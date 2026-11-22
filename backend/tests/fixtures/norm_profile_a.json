@@ -1,0 +1,98 @@
+{
+ "name": "Sample Student",
+ "education": [
+  {
+   "institution": "Example College of Engineering",
+   "degree": "Bachelor of Engineering",
+   "field": "Computer Engineering",
+   "start": "August 2023",
+   "end": "July 2027",
+   "grade": "8.50 CGPA"
+  },
+  {
+   "institution": "Example Junior College",
+   "degree": "Higher Secondary Certificate (12th)",
+   "field": "Science",
+   "start": "2021",
+   "end": "2023",
+   "grade": "80%"
+  },
+  {
+   "institution": "Example School",
+   "degree": "Secondary School Certificate (10th)",
+   "start": "2019",
+   "end": "2021",
+   "grade": "90%"
+  }
+ ],
+ "experience": [
+  {
+   "company": "Acme Labs",
+   "title": "Software Intern",
+   "start": "March 2026",
+   "end": "July 2026",
+   "highlights": [
+    "Built REST APIs in Java and Spring Boot."
+   ]
+  },
+  {
+   "company": "Beta Works",
+   "title": "Web Development Intern",
+   "start": "June 2025",
+   "end": "August 2025",
+   "highlights": [
+    "Built React.js pages."
+   ]
+  }
+ ],
+ "skills": {
+  "languages": [
+   "Java",
+   "JavaScript",
+   "SQL"
+  ],
+  "frameworks_and_libraries": [
+   "React.js",
+   "Spring Boot"
+  ],
+  "databases": [
+   "MySQL"
+  ],
+  "tools_and_platforms": [
+   "Git",
+   "GitHub",
+   "Render"
+  ]
+ },
+ "projects": [
+  {
+   "name": "Shop API",
+   "description": "Storefront backend.",
+   "technologies": [
+    "Java",
+    "Spring Boot",
+    "MySQL"
+   ],
+   "highlights": [
+    "Designed REST endpoints."
+   ]
+  },
+  {
+   "name": "Chat UI",
+   "description": "A React chat front end.",
+   "technologies": [
+    "React.js",
+    "JavaScript"
+   ]
+  }
+ ],
+ "not_experienced": [
+  "Kubernetes",
+  "Node.js backend development",
+  "Docker-based production deployment",
+  "TypeScript"
+ ],
+ "contact": {
+  "linkedin": "https://linkedin.com/in/sample"
+ }
+}

@@ -1,0 +1,618 @@
+{
+ "_comment": "Editable vocabulary for JD matching. Loaded once. 'skills': canonical -> variants (lower-case, both directions, also applied to not_experienced). 'degree' / 'experience': used by the deterministic evaluators in requirements_norm.py. Add real phrasings you meet here and in tests/fixtures/jd_phrasings.json.",
+ "skills": {
+  "years of experience": [
+   "yoe",
+   "yrs of experience",
+   "years experience",
+   "years of exp",
+   "yrs exp",
+   "years of work",
+   "professional experience",
+   "industry experience",
+   "work experience",
+   "relevant experience",
+   "hands-on experience",
+   "hands on experience",
+   "practical experience",
+   "prior experience"
+  ],
+  "internship": [
+   "intern",
+   "interns",
+   "co-op",
+   "coop",
+   "trainee",
+   "apprenticeship",
+   "industrial training"
+  ],
+  "bachelor degree": [
+   "b.s.",
+   "bs degree",
+   "b.sc",
+   "bsc",
+   "b.tech",
+   "btech",
+   "b.e.",
+   "be degree",
+   "bachelor's",
+   "bachelors",
+   "bachelor of engineering",
+   "bachelor of technology",
+   "bachelor of science",
+   "undergraduate degree",
+   "undergraduate"
+  ],
+  "computer science": [
+   "cs",
+   "comp sci",
+   "computer engineering",
+   "information technology",
+   "software engineering degree"
+  ],
+  "javascript": [
+   "js",
+   "ecmascript",
+   "es6"
+  ],
+  "typescript": [
+   "ts"
+  ],
+  "react": [
+   "reactjs",
+   "react.js"
+  ],
+  "node": [
+   "nodejs",
+   "node.js"
+  ],
+  "spring boot": [
+   "springboot",
+   "spring-boot",
+   "spring framework",
+   "spring"
+  ],
+  "kubernetes": [
+   "k8s"
+  ],
+  "postgresql": [
+   "postgres"
+  ],
+  "sql": [
+   "rdbms",
+   "relational database",
+   "relational databases",
+   "relational db",
+   "structured query language",
+   "sql queries",
+   "sql database",
+   "sql databases"
+  ],
+  "rest api": [
+   "rest apis",
+   "restful",
+   "restful api",
+   "restful apis",
+   "rest services",
+   "web services",
+   "http api",
+   "http apis",
+   "rest",
+   "rest-ful"
+  ],
+  "frontend": [
+   "front-end",
+   "front end",
+   "ui development",
+   "client-side",
+   "client side",
+   "web ui",
+   "web uis"
+  ],
+  "backend": [
+   "back-end",
+   "back end",
+   "server-side",
+   "server side"
+  ],
+  "full stack": [
+   "full-stack",
+   "fullstack"
+  ],
+  "object oriented programming": [
+   "oop",
+   "oops",
+   "object-oriented",
+   "object oriented"
+  ],
+  "data structures and algorithms": [
+   "dsa",
+   "data structures",
+   "algorithms",
+   "data structures & algorithms",
+   "ds&a",
+   "ds and algo"
+  ],
+  "machine learning": [
+   "ml",
+   "ml engineering"
+  ],
+  "llm": [
+   "llms",
+   "large language model",
+   "large language models",
+   "generative ai",
+   "genai",
+   "gen ai",
+   "gpt"
+  ],
+  "rag": [
+   "retrieval augmented generation",
+   "retrieval-augmented generation",
+   "retrieval"
+  ],
+  "ci/cd": [
+   "cicd",
+   "ci cd",
+   "continuous integration",
+   "continuous delivery",
+   "continuous deployment",
+   "deployment pipelines"
+  ],
+  "aws": [
+   "amazon web services"
+  ],
+  "gcp": [
+   "google cloud",
+   "google cloud platform"
+  ],
+  "version control": [
+   "git",
+   "github",
+   "gitlab"
+  ],
+  "open source": [
+   "open-source",
+   "oss"
+  ],
+  "unit testing": [
+   "unit tests",
+   "automated tests",
+   "automated testing",
+   "test automation",
+   "tdd"
+  ],
+  "accessibility": [
+   "wcag",
+   "a11y",
+   "web accessibility"
+  ],
+  "agile": [
+   "scrum",
+   "agile methodology",
+   "sprint"
+  ],
+  "cloud": [
+   "cloud platforms",
+   "cloud platform",
+   "cloud computing"
+  ],
+  "mongodb": [
+   "mongo",
+   "mongo db"
+  ],
+  "python": [
+   "py"
+  ],
+  "microservices": [
+   "micro-services",
+   "micro services"
+  ],
+  "docker": [
+   "containerization",
+   "containers",
+   "docker compose"
+  ],
+  "html/css": [
+   "html5",
+   "css3",
+   "html and css",
+   "html & css"
+  ]
+ },
+ "implies": {
+  "sql": [
+   "mysql",
+   "postgresql",
+   "sqlite",
+   "oracle",
+   "mariadb",
+   "sql server",
+   "mssql"
+  ],
+  "relational database": [
+   "mysql",
+   "postgresql",
+   "sqlite",
+   "oracle",
+   "mariadb",
+   "sql server"
+  ],
+  "nosql": [
+   "mongodb",
+   "redis",
+   "cassandra",
+   "dynamodb",
+   "firebase"
+  ],
+  "cloud": [
+   "aws",
+   "gcp",
+   "azure",
+   "vercel",
+   "render",
+   "heroku",
+   "netlify"
+  ],
+  "java backend framework": [
+   "spring boot",
+   "spring",
+   "hibernate"
+  ],
+  "frontend": [
+   "react",
+   "angular",
+   "vue",
+   "html",
+   "css",
+   "javascript",
+   "typescript"
+  ],
+  "version control": [
+   "git",
+   "github",
+   "gitlab"
+  ],
+  "web framework": [
+   "spring boot",
+   "react",
+   "angular",
+   "flask",
+   "django",
+   "fastapi",
+   "express"
+  ]
+ },
+ "degree": {
+  "levels": {
+   "doctorate": [
+    "phd",
+    "ph.d",
+    "ph.d.",
+    "doctorate",
+    "doctoral"
+   ],
+   "master": [
+    "master's",
+    "masters",
+    "master of",
+    "m.tech",
+    "mtech",
+    "m.e.",
+    "mca",
+    "m.sc",
+    "msc",
+    "m.s.",
+    "mba",
+    "postgraduate",
+    "post graduate",
+    "post-graduate",
+    "pg degree",
+    "master degree",
+    "master in",
+    "master's degree"
+   ],
+   "bachelor": [
+    "bachelor's",
+    "bachelors",
+    "bachelor of",
+    "bachelor",
+    "b.e.",
+    "b.e",
+    "b.tech",
+    "btech",
+    "b.sc",
+    "bsc",
+    "b.s.",
+    "b.s",
+    "undergraduate",
+    "graduate",
+    "graduation",
+    "graduates",
+    "degree"
+   ],
+   "diploma": [
+    "diploma",
+    "polytechnic"
+   ],
+   "secondary": [
+    "higher secondary",
+    "secondary",
+    "12th",
+    "10th",
+    "hsc",
+    "ssc"
+   ]
+  },
+  "levels_case_sensitive": {
+   "bachelor": [
+    "BE",
+    "BS",
+    "BSc",
+    "BTech",
+    "B.E",
+    "B.Tech"
+   ],
+   "master": [
+    "MS",
+    "ME",
+    "MTech",
+    "MSc"
+   ]
+  },
+  "any_discipline": [
+   "any graduate",
+   "any discipline",
+   "any stream",
+   "any degree",
+   "any branch",
+   "any field",
+   "any engineering",
+   "all streams",
+   "irrespective of",
+   "graduate in any",
+   "regardless of"
+  ],
+  "engineering_generic": [
+   "engineering graduate",
+   "engineering degree",
+   "engineering discipline",
+   "engineering background",
+   "engineering or",
+   "b.e./b.tech",
+   "be/b.tech",
+   "be / b.tech",
+   "b.e / b.tech",
+   "b.tech/b.e",
+   "engineering field"
+  ],
+  "related_generic": [
+   "computer-related",
+   "computer related",
+   "related technical field",
+   "related technical discipline",
+   "technical field",
+   "technical discipline",
+   "related field",
+   "related discipline",
+   "relevant discipline",
+   "relevant field",
+   "stem",
+   "or related",
+   "or a related",
+   "or similar",
+   "or equivalent field",
+   "quantitative field"
+  ],
+  "computing_phrases": [
+   "computer science",
+   "computer engineering",
+   "information technology",
+   "information science",
+   "information systems",
+   "software engineering",
+   "computer applications",
+   "computing",
+   "electronics and computer",
+   "electronics & computer",
+   "electronics and computing",
+   "artificial intelligence",
+   "data science",
+   "machine learning",
+   "computer technology",
+   "cyber security",
+   "cybersecurity",
+   "informatics"
+  ],
+  "computing_abbrev_case_sensitive": [
+   "CS",
+   "CSE",
+   "IT",
+   "ECE",
+   "AI",
+   "ML",
+   "AIML",
+   "AI/ML",
+   "IS",
+   "EEE"
+  ],
+  "other_fields": [
+   "mechanical",
+   "civil",
+   "chemical",
+   "electrical",
+   "mining",
+   "aerospace",
+   "automobile",
+   "biotechnology",
+   "biomedical",
+   "textile",
+   "mathematics",
+   "statistics",
+   "physics",
+   "commerce",
+   "business administration",
+   "finance",
+   "accounting",
+   "economics",
+   "law",
+   "medicine",
+   "nursing",
+   "pharmacy",
+   "arts"
+  ],
+  "accepts_in_progress": [
+   "pursuing",
+   "final year",
+   "final-year",
+   "currently enrolled",
+   "currently pursuing",
+   "student",
+   "final semester",
+   "graduating in",
+   "expected graduation",
+   "expected to graduate",
+   "about to graduate"
+  ],
+  "preferred_markers": [
+   "preferred",
+   "a plus",
+   "is a plus",
+   "desirable",
+   "bonus",
+   "nice to have",
+   "nice-to-have",
+   "advantage",
+   "good to have",
+   "good-to-have",
+   "optional"
+  ]
+ },
+ "experience": {
+  "fresher": [
+   "fresher",
+   "freshers",
+   "entry level",
+   "entry-level",
+   "new grad",
+   "new graduate",
+   "new-grad",
+   "recent graduate",
+   "recent grad",
+   "graduate trainee",
+   "campus hire",
+   "campus hiring",
+   "campus recruitment",
+   "early career",
+   "early-career",
+   "no experience required",
+   "no prior experience",
+   "0 years",
+   "zero years",
+   "no experience needed",
+   "college graduate",
+   "trainee engineer"
+  ],
+  "fresher_weak": [
+   "internship",
+   "intern",
+   "interns",
+   "internships",
+   "co-op",
+   "apprentice"
+  ],
+  "senior": [
+   "senior",
+   "principal",
+   "staff engineer",
+   "architect level",
+   "lead engineer",
+   "tech lead"
+  ],
+  "generic_words": [
+   "relevant",
+   "professional",
+   "industry",
+   "hands-on",
+   "hands on",
+   "work",
+   "working",
+   "software",
+   "related",
+   "practical",
+   "overall",
+   "total",
+   "prior",
+   "proven",
+   "development",
+   "engineering",
+   "programming",
+   "technical",
+   "commercial",
+   "real-world",
+   "real world",
+   "it",
+   "experience",
+   "exp",
+   "relevant",
+   "full-time",
+   "full time",
+   "of",
+   "in",
+   "with",
+   "and",
+   "or",
+   "the",
+   "a",
+   "as",
+   "using",
+   "on",
+   "years",
+   "year",
+   "yrs",
+   "yr",
+   "development experience",
+   "coding"
+  ],
+  "number_words": {
+   "zero": 0,
+   "one": 1,
+   "two": 2,
+   "three": 3,
+   "four": 4,
+   "five": 5,
+   "six": 6,
+   "seven": 7,
+   "eight": 8,
+   "nine": 9,
+   "ten": 10,
+   "twelve": 12,
+   "fifteen": 15
+  }
+ },
+ "eligibility": {
+  "batch_markers": [
+   "batch",
+   "pass out",
+   "pass-out",
+   "passout",
+   "pass outs",
+   "pass-outs",
+   "passouts",
+   "passing out",
+   "graduating",
+   "graduates of",
+   "class of",
+   "graduation year",
+   "year of passing",
+   "year of graduation"
+  ],
+  "backlog_markers": [
+   "backlog",
+   "backlogs",
+   "arrears",
+   "standing arrears",
+   "kt"
+  ]
+ }
+}

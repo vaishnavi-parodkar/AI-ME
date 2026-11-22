@@ -1,0 +1,523 @@
+{
+  "name": "Vaishnavi Parodkar",
+  "headline": "Software Engineer | AI-Assisted Applications | LLM Integration | Full-Stack Development",
+  "summary": "Computer Engineering student at Don Bosco College of Engineering, Goa, with an interest in building clean, user-focused web applications and AI-powered solutions. Experience working with React.js, Java, Spring Boot, JavaScript, and MySQL through academic projects, personal projects, and internship experience. Built applications involving REST APIs, LLM integration, semantic search, and AI-powered features. Interested in software engineering, frontend development, full-stack development, and AI engineering. Currently expanding knowledge of backend development, system design, and data structures and algorithms.",
+  "location": "Goa, India",
+  "contact": {
+    "email": "",
+    "linkedin": "https://www.linkedin.com/in/vaishnavi-parodkar-4a1b8b28a/",
+    "github": "https://github.com/vaishnavi-parodkar",
+    "portfolio": "https://portfolio-website-two-ruby-81.vercel.app/",
+    "leetcode": "https://leetcode.com/parodkarvaishnavi/"
+  },
+  "skills": {
+    "languages": [
+      "Java",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "SQL",
+      "C++",
+      "C",
+      "Python",
+      "PHP"
+    ],
+    "frameworks_and_libraries": [
+      "React.js",
+      "Spring Boot",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Vite",
+      "Hibernate",
+      "Spring Data JPA",
+      "Angular",
+      "Angular Material",
+      "React Router",
+      "Firebase",
+      "FastAPI",
+      "Pydantic"
+    ],
+    "tools_and_platforms": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "IntelliJ IDEA",
+      "Postman",
+      "Maven",
+      "Vercel",
+      "Render",
+      "MySQL Workbench",
+      "Netlify",
+      "Figma",
+      "Canva",
+      "XAMPP",
+      "phpMyAdmin",
+      "Trello",
+      "Notion",
+      "pytest",
+      "Hugging Face API"
+    ],
+    "databases": [
+      "MySQL",
+      "SQLite"
+    ],
+    "other": [
+      "REST API Development",
+      "LLM Integration",
+      "Retrieval-Augmented Generation (RAG)",
+      "Prompt Engineering",
+      "Semantic Search",
+      "AI Application Development",
+      "Object-Oriented Programming",
+      "Data Structures and Algorithms",
+      "Responsive Web Design",
+      "Agile Methodology",
+      "Open-source contribution (Git/GitHub workflow)"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Bodhami Private Limited",
+      "title": "Technical Consultant Intern",
+      "location": "Margao (Madgaon), Goa · Remote",
+      "start": "August 2026",
+      "end": "September 2026",
+      "highlights": [
+        "8-week Bodhami Technical Internship (3 Aug to 30 Sep 2026); the main deliverable was the capstone project 'AI Career Mentor Marketplace' (see the project of that name).",
+        "Weeks 1-3 (business and domain learning): studied Bodhami's products and users, accessibility/ADA basics, DLT-based SMS gateway concepts (OTP, PE ID, Sender ID, Template ID), the insurance value chain, As-Is/To-Be motor insurance claims with TAT and bottleneck analysis, and requirements techniques (MoSCoW, CTQ, QFD, VOC, traceability matrix).",
+        "Wrote Agile artefacts: use case models, backlog with epics/features/stories, business/technical/task story cards, Gherkin scenarios; reviewed Agile, Waterfall, Iterative and V-Model approaches.",
+        "Studied scalable AWS architecture (CloudFront, S3, EC2, load balancing, auto scaling, RDS/MySQL, Redis) as study work, and designed a health-insurance customer journey and an insurance MySQL database with an ER diagram.",
+        "Hands-on: built and tested a MySQL CRUD REST API in Spring Boot (Controller-Service-Repository) with Postman; built an Angular registration form with validation and routing; built an end-to-end React.js registration flow connected to a backend API and database.",
+        "Weeks 5-8: prepared the capstone synopsis and product backlog, then built the AI Career Mentor Marketplace with React.js, Spring Boot and MySQL, integrating the Groq API for skill-gap analysis and career roadmaps.",
+        "Participated in requirement understanding, workflow analysis, product demonstrations, technical discussions and application testing."
+      ],
+      "scope_note": "Bodhami work = business/domain learning plus the AI Career Mentor Marketplace capstone. Other projects (MediLookUp, Resume Matcher, Money-Monitor, etc.) are personal projects, NOT part of this internship."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Career Mentor Marketplace",
+      "description": "An AI-powered career guidance and mentorship platform that helps users discover suitable career paths, identify skill gaps, create learning roadmaps, and connect with relevant mentors. Built as the capstone of the Bodhami internship.",
+      "technologies": [
+        "React.js",
+        "JavaScript",
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "Hibernate",
+        "Spring Data JPA",
+        "REST APIs",
+        "Groq API",
+        "Postman",
+        "IntelliJ IDEA",
+        "MySQL Workbench",
+        "Git",
+        "GitHub",
+        "Tailwind CSS",
+        "Cohere",
+        "LLMs",
+        "RAG",
+        "Semantic Search"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/AI-Career-Mentor-Marketplace",
+      "highlights": [
+        "Built a React.js frontend and a layered Java Spring Boot backend (controller, service, repository, entity) with REST APIs and a MySQL database.",
+        "Implemented registration/login with password reset tokens, career profile, a trait-based career assessment, career recommendations with match percentages, and career exploration/comparison.",
+        "Built the AI mentor marketplace and mentor chat, a skill assessment with skill-gap analysis, and a personalised career roadmap with steps and progress tracking.",
+        "Integrated LLM-powered features (Groq, Cohere) for career guidance and conversational assistance, with the API key kept on the backend; validated AI-generated skills.",
+        "Implemented a RAG-based approach using mentor knowledge, embeddings and semantic similarity.",
+        "Worked on resume analysis, job discovery, interview simulations and AI-powered career recommendations.",
+        "Designed about 13 database entities (users, profiles, careers, skills, assessments, mentors, roadmaps and steps, reset tokens) and debugged frontend-backend data mapping with Postman and MySQL Workbench.",
+        "Honest scope (from the internship report): persistent mentor chat history, a fully persistent progress dashboard, complete AI mock interviews and live market-data integration are prototype or partial."
+      ],
+      "live": "",
+      "built_at": "Bodhami Private Limited (Technical Consultant Intern)"
+    },
+    {
+      "name": "MediLookUp",
+      "description": "A responsive medicine information platform: search medicines via the live OpenFDA drug label API, chat with an AI assistant about dosage, side effects and interactions, check interactions between 2-5 medicines, and compare two medicines side by side.",
+      "technologies": [
+        "React.js",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "React Router",
+        "Groq API",
+        "LLaMA 3.3 70B",
+        "OpenFDA API",
+        "Vercel Serverless Functions",
+        "Vercel"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/MediLookup",
+      "highlights": [
+        "Integrated the Groq API (LLaMA 3.3 70B) through a Vercel serverless function so the API key stays off the frontend.",
+        "Built medicine search on the OpenFDA drug label API with brand/generic name lookup and a detail view.",
+        "Implemented an AI-powered drug interaction checker for 2-5 medicines and an AI medicine assistant chat.",
+        "Built a side-by-side medicine comparison across 11 fields, saved favourites (localStorage) and dark/light mode.",
+        "Responsive design for desktop, tablet and mobile with React and Tailwind CSS."
+      ],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "AI Resume–Job Requirement Matcher",
+      "description": "A working MVP that extracts candidate information from PDF/DOCX resumes with Groq, validates it with Pydantic, and compares multiple candidates against HR-defined job requirements with explainable matching.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "Groq API",
+        "pypdf",
+        "python-docx",
+        "pytest",
+        "React.js",
+        "JavaScript",
+        "Vite",
+        "CSS",
+        "Vercel",
+        "Render"
+      ],
+      "link": "",
+      "highlights": [
+        "Extracts structured candidate profiles from PDF and DOCX resumes (5 MB max) using the Groq LLM, validated with Pydantic models.",
+        "Explainable skill, experience and education matching with a weighted match percentage (skills 60%, experience 25%, education 15%); missing information is reported as 'Not assessable' rather than a failure.",
+        "Multi-candidate shortlist with ranking, search, filtering and CSV export; shows token usage.",
+        "Backend tested with pytest; frontend deployable to Vercel and FastAPI backend to Render.",
+        "Limitations: no OCR, authentication or database; skill aliases use a small explicit mapping, not semantic similarity."
+      ],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Money-Monitor",
+      "description": "AI-powered financial wellness platform that analyses savings, debt, investments, insurance and spending habits to generate a personalised Money Health Score with actionable insights.",
+      "technologies": [
+        "React.js",
+        "Tailwind CSS",
+        "CSS",
+        "Groq API"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Money-Monitor",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Internship Management System",
+      "description": "Web-based system where students browse and apply for internships, companies post opportunities and admins oversee the process.",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Internship-management-system",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Parking Lot Management",
+      "description": "Parking lot web app where users register/login, view and book slots, make payments and exit parking, while admins monitor slot availability.",
+      "technologies": [
+        "React.js",
+        "Bootstrap",
+        "CSS"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/parking-lot-management",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Episolio (TV Shows Website)",
+      "description": "TV show discovery web app to browse and search popular shows using data from the TVMaze API.",
+      "technologies": [
+        "React.js",
+        "Vite",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TVMaze API"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/TV-Shows-Website",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Expense Splitter",
+      "description": "Interactive web app to split shared expenses among friends, roommates or groups, with dark mode and local data storage.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Expense-Splitter",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Vault to Learn",
+      "description": "Responsive web app that helps students access study materials such as notes and videos.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SQLite"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Vault-to-Learn",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Goa Heritage Preservation Initiative",
+      "description": "Website about Goa heritage preservation.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Goa-Heritage-Preservation-Initiative",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "E-commerce Website",
+      "description": "Static e-commerce website built with React.js.",
+      "technologies": [
+        "React.js",
+        "CSS"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Ecommerce-static-website-using-Reactjs",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "PDF Summarizer",
+      "description": "PDF summarizer web app using the Hugging Face API.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Hugging Face API"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/pdf-summarizer",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "SDG4 Quality Education Website",
+      "description": "Website on Sustainable Development Goal 4, Quality Education.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/sdg4-quality-education-website",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Car Rental System (C++)",
+      "description": "Car rental system built in C++.",
+      "technologies": [
+        "C++"
+      ],
+      "link": "https://github.com/vaishnavi-parodkar/Car-rental-system-using-cpp",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Survey Form",
+      "description": "Survey form project.",
+      "technologies": [],
+      "link": "https://github.com/vaishnavi-parodkar/Survey-Form",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "StudentIQ Agent",
+      "description": "Project repository named studentiqAgent; no further details provided.",
+      "technologies": [],
+      "link": "https://github.com/vaishnavi-parodkar/studentiqAgent",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    },
+    {
+      "name": "Finance Dashboard",
+      "description": "Finance dashboard project.",
+      "technologies": [],
+      "link": "https://github.com/vaishnavi-parodkar/Finance-Dashboard",
+      "highlights": [],
+      "live": "",
+      "built_at": "Personal project"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Don Bosco College of Engineering, Fatorda, Goa",
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Engineering",
+      "start": "August 2023",
+      "end": "July 2027",
+      "grade": "8.69 CGPA"
+    },
+    {
+      "institution": "Shree Damodar Higher Secondary School of Science",
+      "degree": "Higher Secondary Certificate (12th)",
+      "field": "Science",
+      "start": "2021",
+      "end": "2023",
+      "grade": "77.5%"
+    },
+    {
+      "institution": "Mahila & Nutan English High School",
+      "degree": "Secondary School Certificate (10th)",
+      "field": "",
+      "start": "",
+      "end": "2021",
+      "grade": "92%"
+    }
+  ],
+  "certifications": [
+    "Postman API Fundamentals",
+    "Goldman Sachs Software Engineering Job Simulation",
+    "Bosscoder Academy - Data Structures and Algorithms",
+    "Google Cybersecurity Certificate",
+    "Google AI/ML Training",
+    "AICTE-Eduskills AI/ML Virtual Internship"
+  ],
+  "achievements": [
+    "ET Gen AI Hackathon 2026 - Semi-Finalist",
+    "Smart India Hackathon (SIH) 2025 Participant",
+    "L'Oréal Brandstorm 2026 Participant",
+    "GirlScript Summer of Code Contributor",
+    "Hacktoberfest Contributor",
+    "Earned 3 Hacktoberfest badges",
+    "LeetCode 50-Day Coding Badge",
+    "Contributed to open-source projects including AlgoVisualizer and You-Dont-Need-JavaScript."
+  ],
+  "spoken_languages": [
+    "English"
+  ],
+  "interests": [
+    "Software Engineering",
+    "Frontend Development",
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "LLM Applications",
+    "Generative AI",
+    "Open-Source Contribution",
+    "Problem Solving"
+  ],
+  "not_experienced": [
+    "Kubernetes",
+    "Docker-based production deployment",
+    "Microservices architecture in production",
+    "AWS hands-on infrastructure management",
+    "Node.js backend development",
+    "TypeScript",
+    "Python backend development in production",
+    "Machine Learning model training",
+    "Deep Learning model development",
+    "DevOps engineering",
+    "Blockchain development",
+    "iOS development",
+    "Android native development",
+    "Rust",
+    "Go"
+  ],
+  "personal": {
+    "_how_to_fill": "Write in FIRST PERSON, honest and specific. Empty values are fine: the bot will say 'hasn't shared that yet'. No salary fields exist on purpose. See PERSONAL_QA_TEMPLATE.md.",
+    "strengths_soft": "",
+    "weaknesses_and_how_im_improving": "",
+    "work_style": "",
+    "career_goals": "",
+    "why_hire_me": "",
+    "what_im_looking_for": "",
+    "availability": "",
+    "relocation_and_work_mode": "",
+    "background_story": "",
+    "hobbies_and_values": "",
+    "faq": []
+  },
+  "resume": "",
+  "other_programs": [
+    {
+      "company": "Ping Digital Broadcast Pvt. Ltd",
+      "title": "Google Student Ambassador Intern (Campus Ambassador Program)",
+      "location": "Remote",
+      "start": "September 2025",
+      "end": "December 2025",
+      "highlights": [
+        "Participated in the Google Student Ambassador Program, driving engagement with Google Gemini AI content.",
+        "Promoted Google initiatives by sharing official links and encouraging peers to explore Google Gemini, meeting the assigned engagement targets.",
+        "Non-technical role: gained exposure to digital promotion and online community engagement."
+      ],
+      "type": "Campus ambassador programme (non-technical)"
+    },
+    {
+      "company": "DigitalOcean (Hacktoberfest 2025)",
+      "title": "Open Source Contributor",
+      "location": "Remote",
+      "start": "October 2025",
+      "end": "October 2025",
+      "highlights": [
+        "Contributed to open-source repositories as part of Hacktoberfest 2025, organised by DigitalOcean and GitHub.",
+        "Gained experience with Git, the GitHub pull-request workflow and collaborative development."
+      ],
+      "type": "Open-source contribution"
+    },
+    {
+      "company": "GirlScript Foundation (GSSoC'25)",
+      "title": "Tech Contributor",
+      "location": "Remote",
+      "start": "September 2025",
+      "end": "October 2025",
+      "highlights": [
+        "Selected as a tech contributor for GirlScript Summer of Code 2025, an open-source programme.",
+        "Fixed UI theme issues for better accessibility and design consistency.",
+        "Contributed to the AlgoVisualizer repository and earned points for Level 1 and Level 2 pull requests."
+      ],
+      "type": "Open-source programme"
+    },
+    {
+      "company": "Lenovo India (Lenovo LEAP)",
+      "title": "Web Development Intern",
+      "location": "Remote",
+      "start": "June 2025",
+      "end": "August 2025",
+      "highlights": [
+        "Built responsive UIs with HTML and CSS (Flexbox and Grid) and implemented functionality with JavaScript.",
+        "Learned through structured modules, masterclasses and hands-on projects, following clean-code practices.",
+        "Completed a project applying all the skills learned."
+      ],
+      "type": "Virtual internship (learning programme)"
+    },
+    {
+      "company": "AICTE NEAT (India Edu Program by Google for Developers, with AICTE and Eduskills)",
+      "title": "AI-ML Virtual Intern",
+      "location": "Remote",
+      "start": "April 2024",
+      "end": "June 2024",
+      "highlights": [
+        "Completed a 10-week virtual internship on AI/ML fundamentals through structured modules, exercises and guided coursework.",
+        "Learning-based programme; no model-training project is documented."
+      ],
+      "type": "Virtual internship (learning programme)"
+    }
+  ],
+  "other_programs_note": "These are virtual internships, a campus-ambassador programme and open-source contributions. They are real and documented but are NOT counted as work experience; the only internship counted as work experience is Bodhami."
+}

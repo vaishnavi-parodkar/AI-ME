@@ -1,0 +1,62 @@
+{
+  "name": "Test Candidate",
+  "headline": "Fictional backend engineer (TEST FIXTURE ONLY)",
+  "summary": "Fictional profile used only by automated tests.",
+  "contact": {
+    "email": "test@example.com",
+    "github": "https://github.com/example",
+    "phone": "+00 000 000 0000"
+  },
+  "skills": {
+    "languages": [
+      "Python",
+      "SQL"
+    ],
+    "frameworks_and_libraries": [
+      "FastAPI",
+      "React"
+    ],
+    "tools_and_platforms": [
+      "Docker"
+    ]
+  },
+  "experience": [
+    {
+      "company": "ExampleCorp",
+      "title": "Backend Developer",
+      "start": "2021",
+      "end": "2023",
+      "highlights": [
+        "Built REST APIs in FastAPI"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Demo Chat",
+      "description": "A chat app",
+      "technologies": [
+        "Python",
+        "React"
+      ]
+    }
+  ],
+  "not_experienced": [
+    "Kubernetes",
+    "Rust"
+  ],
+  "personal": {
+    "weaknesses_and_how_im_improving": "I over-engineer early designs; I now write a one-page plan first.",
+    "availability": "Can join from July 2027.",
+    "faq": [
+      {
+        "question": "What salary do you expect?",
+        "answer": "SECRET-SALARY-NUMBER"
+      },
+      {
+        "question": "Favourite editor?",
+        "answer": "VS Code."
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+# Optional Render Blueprint. Or create the service by hand (see README).
+services:
+  - type: web
+    name: ai-me-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GROQ_API_KEY
+        sync: false          # set in the Render dashboard, never in git
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GROQ_FALLBACK_MODELS
+        value: openai/gpt-oss-20b,llama-3.3-70b-versatile,llama-3.1-8b-instant
+      - key: GROQ_API_KEYS
+        sync: false          # optional: extra keys, comma separated
+      - key: ALLOWED_ORIGINS
+        sync: false          # your Vercel URL, e.g. https://ai-me.vercel.app
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "20"
+      - key: DAILY_REQUEST_CAP
+        value: "800"

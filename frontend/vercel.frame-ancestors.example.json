@@ -1,0 +1,11 @@
+{
+  "_readme": "Optional. Merge the header below into vercel.json's headers to allow embedding ONLY on your own site(s). Without it any site may iframe the chat. Replace YOUR-SITE.example, then delete this _readme.",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self' https://YOUR-SITE.example" }
+      ]
+    }
+  ]
+}

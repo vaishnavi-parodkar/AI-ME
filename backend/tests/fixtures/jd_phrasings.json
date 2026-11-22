@@ -1,0 +1,281 @@
+{
+ "today": "2026-11-21",
+ "cases": [
+  {
+   "text": "BE/B.E./B.Tech in CS/CSE/IT or related",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "B.E. or B.Tech in Computer Science, IT or related",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Bachelor's degree in a computer-related field",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Bachelor of Engineering in Computer Engineering",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Bachelor's degree in Computer Science or equivalent practical experience",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Any engineering graduate",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Graduate in any discipline",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Bachelor's degree, any stream",
+   "category": "degree",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "Master's degree required",
+   "category": "degree",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "MCA or M.Tech required",
+   "category": "degree",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "PhD in a related field",
+   "category": "degree",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "Master's degree preferred",
+   "category": "degree",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "Mechanical engineering degree",
+   "category": "degree",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "Currently pursuing final year B.E./B.Tech",
+   "category": "degree",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "0-2 years of experience",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "YOE 0-1",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "YOE: 0 to 2",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "Fresher",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "Entry level / new grad",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "Graduate trainee, campus hire",
+   "category": "experience",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "1+ years of relevant experience",
+   "category": "experience",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "2+ years professional experience",
+   "category": "experience",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "Minimum three years of work experience",
+   "category": "experience",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "3 to 5 yrs",
+   "category": "experience",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "At least five years of industry experience",
+   "category": "experience",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "5+ years of Java",
+   "category": "experience",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "3+ years of Rust",
+   "category": "experience",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "2026 batch",
+   "category": "eligibility",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "2027 pass-outs only",
+   "category": "eligibility",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "Batch of 2025 or 2026",
+   "category": "eligibility",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "60% throughout",
+   "category": "eligibility",
+   "status": "partial",
+   "profile": "A"
+  },
+  {
+   "text": "7 CGPA and above",
+   "category": "eligibility",
+   "status": "met",
+   "profile": "A"
+  },
+  {
+   "text": "Minimum 9.0 CGPA",
+   "category": "eligibility",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "No active backlogs",
+   "category": "eligibility",
+   "status": "missing",
+   "profile": "A"
+  },
+  {
+   "text": "Java or Python backend",
+   "category": "skill",
+   "status": null,
+   "profile": "A"
+  },
+  {
+   "text": "High degree of ownership",
+   "category": "skill",
+   "status": null,
+   "profile": "A"
+  },
+  {
+   "text": "Java 11+",
+   "category": "skill",
+   "status": null,
+   "profile": "A"
+  },
+  {
+   "text": "Bachelor's degree in any field",
+   "category": "degree",
+   "status": "met",
+   "profile": "B"
+  },
+  {
+   "text": "Master's degree in engineering",
+   "category": "degree",
+   "status": "met",
+   "profile": "B"
+  },
+  {
+   "text": "PhD",
+   "category": "degree",
+   "status": "missing",
+   "profile": "B"
+  },
+  {
+   "text": "Mechanical engineering degree",
+   "category": "degree",
+   "status": "met",
+   "profile": "B"
+  },
+  {
+   "text": "B.E./B.Tech in Computer Science",
+   "category": "degree",
+   "status": "missing",
+   "profile": "B"
+  },
+  {
+   "text": "2+ years professional experience",
+   "category": "experience",
+   "status": "met",
+   "profile": "B"
+  },
+  {
+   "text": "5+ years of experience",
+   "category": "experience",
+   "status": "met",
+   "profile": "B"
+  },
+  {
+   "text": "8+ years of experience",
+   "category": "experience",
+   "status": "partial",
+   "profile": "B"
+  },
+  {
+   "text": "Fresher",
+   "category": "experience",
+   "status": "met",
+   "profile": "B"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "name": "Sample Engineer",
+ "education": [
+  {
+   "institution": "Example University",
+   "degree": "Bachelor of Technology",
+   "field": "Mechanical Engineering",
+   "start": "2015",
+   "end": "2019",
+   "grade": "7.2 CGPA"
+  },
+  {
+   "institution": "Example University",
+   "degree": "M.Tech",
+   "field": "Thermal Engineering",
+   "start": "2019",
+   "end": "2021",
+   "grade": "8.0 CGPA"
+  }
+ ],
+ "experience": [
+  {
+   "company": "Gamma Corp",
+   "title": "Design Engineer",
+   "start": "January 2021",
+   "end": "Present",
+   "highlights": [
+    "Led CAD design reviews."
+   ]
+  },
+  {
+   "company": "Delta Ltd",
+   "title": "Consultant",
+   "start": "June 2022",
+   "end": "December 2023",
+   "highlights": [
+    "Overlaps with Gamma role."
+   ]
+  }
+ ],
+ "skills": {
+  "tools": [
+   "AutoCAD",
+   "Python"
+  ]
+ },
+ "projects": [
+  {
+   "name": "Heat Exchanger Study",
+   "description": "Simulation.",
+   "technologies": [
+    "Python",
+    "ANSYS"
+   ]
+  }
+ ],
+ "not_experienced": []
+}

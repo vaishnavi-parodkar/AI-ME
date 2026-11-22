@@ -1,0 +1,12 @@
+# Pinned to the latest stable releases as of 2026-11-21 (PyPI)
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+groq==1.7.0
+python-multipart==0.0.34
+pypdf==7.1.1
+python-dotenv==1.2.4
+python-docx==1.2.0
+httpx==0.28.1
+# test-only
+pytest==9.2.0

@@ -1,0 +1,17 @@
+# Optional: pings the backend /health every 10 minutes so free hosting stays warm.
+# Off by default. To enable: repo Settings > Secrets and variables > Actions > Variables,
+# add BACKEND_HEALTH_URL = https://your-backend.example.com/health
+# Note: GitHub may disable scheduled workflows after 60 days without repo activity.
+name: keepalive
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    if: ${{ vars.BACKEND_HEALTH_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS --max-time 60 "$URL" > /dev/null
+        env:
+          URL: ${{ vars.BACKEND_HEALTH_URL }}
