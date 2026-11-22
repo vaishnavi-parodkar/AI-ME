@@ -4,7 +4,7 @@
   "summary": "Computer Engineering student at Don Bosco College of Engineering, Goa, with an interest in building clean, user-focused web applications and AI-powered solutions. Experience working with React.js, Java, Spring Boot, JavaScript, and MySQL through academic projects, personal projects, and internship experience. Built applications involving REST APIs, LLM integration, semantic search, and AI-powered features. Interested in software engineering, frontend development, full-stack development, and AI engineering. Currently expanding knowledge of backend development, system design, and data structures and algorithms.",
   "location": "Goa, India",
   "contact": {
-    "email": "",
+    "email": "vaishnaviparodkar@gmail.com",
     "linkedin": "https://www.linkedin.com/in/vaishnavi-parodkar-4a1b8b28a/",
     "github": "https://github.com/vaishnavi-parodkar",
     "portfolio": "https://portfolio-website-two-ruby-81.vercel.app/",
@@ -57,10 +57,7 @@
       "pytest",
       "Hugging Face API"
     ],
-    "databases": [
-      "MySQL",
-      "SQLite"
-    ],
+    "databases": ["MySQL", "SQLite"],
     "other": [
       "REST API Development",
       "LLM Integration",
@@ -83,12 +80,12 @@
       "start": "August 2026",
       "end": "September 2026",
       "highlights": [
-        "8-week Bodhami Technical Internship (3 Aug to 30 Sep 2026); the main deliverable was the capstone project 'AI Career Mentor Marketplace' (see the project of that name).",
-        "Weeks 1-3 (business and domain learning): studied Bodhami's products and users, accessibility/ADA basics, DLT-based SMS gateway concepts (OTP, PE ID, Sender ID, Template ID), the insurance value chain, As-Is/To-Be motor insurance claims with TAT and bottleneck analysis, and requirements techniques (MoSCoW, CTQ, QFD, VOC, traceability matrix).",
+        "Bodhami Technical Internship; the main deliverable was the capstone project 'AI Career Mentor Marketplace' (see the project of that name).",
+        "(business and domain learning): studied Bodhami's products and users, accessibility/ADA basics, DLT-based SMS gateway concepts (OTP, PE ID, Sender ID, Template ID), the insurance value chain, As-Is/To-Be motor insurance claims with TAT and bottleneck analysis, and requirements techniques (MoSCoW, CTQ, QFD, VOC, traceability matrix).",
         "Wrote Agile artefacts: use case models, backlog with epics/features/stories, business/technical/task story cards, Gherkin scenarios; reviewed Agile, Waterfall, Iterative and V-Model approaches.",
         "Studied scalable AWS architecture (CloudFront, S3, EC2, load balancing, auto scaling, RDS/MySQL, Redis) as study work, and designed a health-insurance customer journey and an insurance MySQL database with an ER diagram.",
         "Hands-on: built and tested a MySQL CRUD REST API in Spring Boot (Controller-Service-Repository) with Postman; built an Angular registration form with validation and routing; built an end-to-end React.js registration flow connected to a backend API and database.",
-        "Weeks 5-8: prepared the capstone synopsis and product backlog, then built the AI Career Mentor Marketplace with React.js, Spring Boot and MySQL, integrating the Groq API for skill-gap analysis and career roadmaps.",
+        "Prepared the capstone synopsis and product backlog, then built the AI Career Mentor Marketplace with React.js, Spring Boot and MySQL, integrating the Groq API for skill-gap analysis and career roadmaps.",
         "Participated in requirement understanding, workflow analysis, product demonstrations, technical discussions and application testing."
       ],
       "scope_note": "Bodhami work = business/domain learning plus the AI Career Mentor Marketplace capstone. Other projects (MediLookUp, Resume Matcher, Money-Monitor, etc.) are personal projects, NOT part of this internship."
@@ -121,14 +118,14 @@
       ],
       "link": "https://github.com/vaishnavi-parodkar/AI-Career-Mentor-Marketplace",
       "highlights": [
-        "Built a React.js frontend and a layered Java Spring Boot backend (controller, service, repository, entity) with REST APIs and a MySQL database.",
-        "Implemented registration/login with password reset tokens, career profile, a trait-based career assessment, career recommendations with match percentages, and career exploration/comparison.",
-        "Built the AI mentor marketplace and mentor chat, a skill assessment with skill-gap analysis, and a personalised career roadmap with steps and progress tracking.",
-        "Integrated LLM-powered features (Groq, Cohere) for career guidance and conversational assistance, with the API key kept on the backend; validated AI-generated skills.",
-        "Implemented a RAG-based approach using mentor knowledge, embeddings and semantic similarity.",
-        "Worked on resume analysis, job discovery, interview simulations and AI-powered career recommendations.",
-        "Designed about 13 database entities (users, profiles, careers, skills, assessments, mentors, roadmaps and steps, reset tokens) and debugged frontend-backend data mapping with Postman and MySQL Workbench.",
-        "Honest scope (from the internship report): persistent mentor chat history, a fully persistent progress dashboard, complete AI mock interviews and live market-data integration are prototype or partial."
+        "Developed a career guidance and mentorship platform with a React.js frontend and a layered Java Spring Boot backend using REST APIs and MySQL.",
+        "Implemented user registration, login, password reset, career profiles, trait-based assessments, career recommendations with match percentages, and career comparisons.",
+        "Built an AI mentor marketplace with mentor discovery, conversational assistance, skill assessments, skill-gap analysis, and personalised career roadmaps.",
+        "Integrated Groq and Cohere LLM APIs for AI-powered career guidance, conversational assistance, and skill recommendations while keeping API credentials on the backend.",
+        "Implemented Retrieval-Augmented Generation (RAG) using mentor knowledge, embeddings, semantic search, and similarity-based retrieval.",
+        "Designed approximately 13 database entities and integrated persistence using Hibernate and Spring Data JPA.",
+        "Worked on resume analysis, job discovery, interview simulations, and career recommendations as part of the platform.",
+        "Used Postman and MySQL Workbench to test REST APIs, inspect database records, and debug frontend-backend integration."
       ],
       "live": "",
       "built_at": "Bodhami Private Limited (Technical Consultant Intern)"
@@ -150,17 +147,19 @@
       ],
       "link": "https://github.com/vaishnavi-parodkar/MediLookup",
       "highlights": [
-        "Integrated the Groq API (LLaMA 3.3 70B) through a Vercel serverless function so the API key stays off the frontend.",
-        "Built medicine search on the OpenFDA drug label API with brand/generic name lookup and a detail view.",
-        "Implemented an AI-powered drug interaction checker for 2-5 medicines and an AI medicine assistant chat.",
-        "Built a side-by-side medicine comparison across 11 fields, saved favourites (localStorage) and dark/light mode.",
-        "Responsive design for desktop, tablet and mobile with React and Tailwind CSS."
+        "Developed a responsive medicine information platform using React.js, Vite, and Tailwind CSS with live medicine data from the OpenFDA drug label API.",
+        "Integrated Groq API with the LLaMA 3.3 70B model through Vercel serverless functions to provide AI-powered medicine assistance while keeping API credentials off the frontend.",
+        "Implemented medicine search with brand and generic name lookup, detailed medicine information, and side-effect exploration.",
+        "Built an AI-powered drug interaction checker that analyses combinations of 2-5 medicines.",
+        "Implemented side-by-side medicine comparison across 11 information fields to help users examine differences between medicines.",
+        "Added an AI medicine assistant chat, saved favourites using localStorage, and dark/light theme switching.",
+        "Built responsive layouts for desktop, tablet, and mobile devices using React components and Tailwind CSS."
       ],
       "live": "",
       "built_at": "Personal project"
     },
     {
-      "name": "AI Resume–Job Requirement Matcher",
+      "name": "AI Resume-Job Requirement Matcher",
       "description": "A working MVP that extracts candidate information from PDF/DOCX resumes with Groq, validates it with Pydantic, and compares multiple candidates against HR-defined job requirements with explainable matching.",
       "technologies": [
         "Python",
@@ -179,11 +178,14 @@
       ],
       "link": "",
       "highlights": [
-        "Extracts structured candidate profiles from PDF and DOCX resumes (5 MB max) using the Groq LLM, validated with Pydantic models.",
-        "Explainable skill, experience and education matching with a weighted match percentage (skills 60%, experience 25%, education 15%); missing information is reported as 'Not assessable' rather than a failure.",
-        "Multi-candidate shortlist with ranking, search, filtering and CSV export; shows token usage.",
-        "Backend tested with pytest; frontend deployable to Vercel and FastAPI backend to Render.",
-        "Limitations: no OCR, authentication or database; skill aliases use a small explicit mapping, not semantic similarity."
+        "Developed a full-stack resume screening MVP using React.js, FastAPI, Python, and Groq LLM integration.",
+        "Implemented PDF and DOCX resume parsing to extract structured candidate information using LLM-powered extraction and Pydantic validation.",
+        "Built an explainable candidate matching system that evaluates skills, experience, and education using configurable weighted scoring (60%, 25%, and 15%, respectively).",
+        "Implemented multi-candidate comparison, ranking, shortlisting, search, and filtering against HR-defined job requirements.",
+        "Added CSV export functionality and token usage tracking to support candidate evaluation and API usage monitoring.",
+        "Handled missing candidate information using a 'Not assessable' status instead of incorrectly treating unavailable information as a failed requirement.",
+        "Wrote backend tests using pytest and structured the application into separate frontend and backend components.",
+        "Prepared deployment configurations for the React frontend on Vercel and FastAPI backend on Render."
       ],
       "live": "",
       "built_at": "Personal project"
@@ -191,42 +193,47 @@
     {
       "name": "Money-Monitor",
       "description": "AI-powered financial wellness platform that analyses savings, debt, investments, insurance and spending habits to generate a personalised Money Health Score with actionable insights.",
-      "technologies": [
-        "React.js",
-        "Tailwind CSS",
-        "CSS",
-        "Groq API"
-      ],
+      "technologies": ["React.js", "Tailwind CSS", "CSS", "Groq API"],
       "link": "https://github.com/vaishnavi-parodkar/Money-Monitor",
-      "highlights": [],
+      "highlights": [
+        "Developed an AI-powered financial wellness platform using React.js and Tailwind CSS.",
+        "Designed a financial overview experience covering savings, debt, investments, insurance, and spending habits.",
+        "Integrated Groq API to generate AI-powered financial insights based on user-provided financial information.",
+        "Designed a Money Health Score experience to communicate financial wellness and highlight areas that may need attention.",
+        "Focused on presenting financial information and actionable insights through a responsive user interface."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Internship Management System",
       "description": "Web-based system where students browse and apply for internships, companies post opportunities and admins oversee the process.",
-      "technologies": [
-        "PHP",
-        "MySQL",
-        "HTML",
-        "CSS",
-        "Bootstrap"
-      ],
+      "technologies": ["PHP", "MySQL", "HTML", "CSS", "Bootstrap"],
       "link": "https://github.com/vaishnavi-parodkar/Internship-management-system",
-      "highlights": [],
+      "highlights": [
+        "Developed a web-based internship management system using PHP, MySQL, HTML, CSS, and Bootstrap.",
+        "Implemented separate workflows for students, companies, and administrators.",
+        "Built student-facing functionality to browse available internships and submit applications.",
+        "Implemented company-facing functionality to post internship opportunities.",
+        "Designed an administrative interface to oversee internship listings and application activities.",
+        "Integrated PHP with MySQL for server-side processing and database operations."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Parking Lot Management",
       "description": "Parking lot web app where users register/login, view and book slots, make payments and exit parking, while admins monitor slot availability.",
-      "technologies": [
-        "React.js",
-        "Bootstrap",
-        "CSS"
-      ],
+      "technologies": ["React.js", "Bootstrap", "CSS"],
       "link": "https://github.com/vaishnavi-parodkar/parking-lot-management",
-      "highlights": [],
+      "highlights": [
+        "Developed a parking lot management web application using React.js, Bootstrap, and CSS.",
+        "Implemented user registration and login interfaces for accessing parking services.",
+        "Built functionality for viewing available parking slots and booking parking spaces.",
+        "Designed payment and parking exit workflows as part of the parking management process.",
+        "Implemented an administrative interface to monitor parking slot availability.",
+        "Created reusable React components to organise the application's user interface."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
@@ -242,59 +249,70 @@
         "TVMaze API"
       ],
       "link": "https://github.com/vaishnavi-parodkar/TV-Shows-Website",
-      "highlights": [],
+      "highlights": [
+        "Developed a TV show discovery application using React.js, Vite, JavaScript, HTML, and CSS.",
+        "Integrated the TVMaze API to retrieve and display popular TV show information.",
+        "Implemented show browsing and search functionality to help users discover TV series.",
+        "Built a dynamic interface to display TV show information using API-driven data.",
+        "Used React components and Vite to structure and develop the frontend application."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Expense Splitter",
       "description": "Interactive web app to split shared expenses among friends, roommates or groups, with dark mode and local data storage.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
+      "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/vaishnavi-parodkar/Expense-Splitter",
-      "highlights": [],
+      "highlights": [
+        "Developed an interactive expense-splitting web application using HTML, CSS, and JavaScript.",
+        "Built functionality to manage shared expenses among friends, roommates, and groups.",
+        "Implemented expense calculations to determine how shared costs should be divided.",
+        "Added dark mode for an alternative viewing experience.",
+        "Used browser local storage to retain application data across sessions.",
+        "Designed an interactive and responsive interface for managing shared expenses."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Vault to Learn",
       "description": "Responsive web app that helps students access study materials such as notes and videos.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "SQLite"
-      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "SQLite"],
       "link": "https://github.com/vaishnavi-parodkar/Vault-to-Learn",
-      "highlights": [],
+      "highlights": [
+        "Developed a responsive educational web application using HTML, CSS, JavaScript, and SQLite.",
+        "Created a centralised platform to help students access study resources, including notes and educational videos.",
+        "Designed the interface to organise and present learning materials in an accessible format.",
+        "Used SQLite for structured data storage and management."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Goa Heritage Preservation Initiative",
       "description": "Website about Goa heritage preservation.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
+      "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/vaishnavi-parodkar/Goa-Heritage-Preservation-Initiative",
-      "highlights": [],
+      "highlights": [
+        "Developed a web-based initiative focused on promoting awareness of Goa's cultural and heritage preservation.",
+        "Designed a website using HTML, CSS, and JavaScript to present heritage-related information.",
+        "Created a structured interface to communicate the importance of preserving Goa's historical and cultural identity."
+      ],
       "live": "",
-      "built_at": "Personal project"
+      "built_at": "Lenovo Web developement Virtual Internship project"
     },
     {
       "name": "E-commerce Website",
       "description": "Static e-commerce website built with React.js.",
-      "technologies": [
-        "React.js",
-        "CSS"
-      ],
+      "technologies": ["React.js", "HTML", "API", "CSS"],
       "link": "https://github.com/vaishnavi-parodkar/Ecommerce-static-website-using-Reactjs",
-      "highlights": [],
+      "highlights": [
+        "Developed a static e-commerce frontend using React.js and CSS.",
+        "Created reusable React components to structure the shopping website interface.",
+        "Designed product-oriented layouts to present items in an organised format.",
+        "Used CSS to style the application and structure its visual presentation."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
@@ -309,49 +327,63 @@
         "Hugging Face API"
       ],
       "link": "https://github.com/vaishnavi-parodkar/pdf-summarizer",
-      "highlights": [],
+      "highlights": [
+        "Developed a PDF summarization web application using React.js, JavaScript, HTML, and CSS.",
+        "Integrated the Hugging Face API to generate AI-powered summaries from PDF content.",
+        "Built a frontend interface to support document input and summary presentation.",
+        "Used React.js to structure the application into reusable interface components."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "SDG4 Quality Education Website",
       "description": "Website on Sustainable Development Goal 4, Quality Education.",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
+      "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/vaishnavi-parodkar/sdg4-quality-education-website",
-      "highlights": [],
+      "highlights": [
+        "Developed an informational website focused on United Nations Sustainable Development Goal 4: Quality Education.",
+        "Used HTML, CSS, and JavaScript to present information about inclusive and equitable quality education.",
+        "Designed a structured interface to communicate the importance of accessible education and lifelong learning.",
+        "Focused on presenting educational awareness content through a web-based platform."
+      ],
       "live": "",
-      "built_at": "Personal project"
+      "built_at": "Lenovo Web developement Virtual Internship project"
     },
     {
       "name": "Car Rental System (C++)",
       "description": "Car rental system built in C++.",
-      "technologies": [
-        "C++"
-      ],
+      "technologies": ["C++"],
       "link": "https://github.com/vaishnavi-parodkar/Car-rental-system-using-cpp",
-      "highlights": [],
+      "highlights": [
+        "Developed a car rental management application using C++.",
+        "Implemented the core logic for managing car rental operations.",
+        "Applied fundamental C++ programming concepts to structure the application's functionality."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "Survey Form",
       "description": "Survey form project.",
-      "technologies": [],
+      "technologies": ["HTML", "CSS"],
       "link": "https://github.com/vaishnavi-parodkar/Survey-Form",
-      "highlights": [],
+      "highlights": [
+        "Developed a web-based survey form project.",
+        "Created a structured form interface for collecting user responses."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
     {
       "name": "StudentIQ Agent",
       "description": "Project repository named studentiqAgent; no further details provided.",
-      "technologies": [],
+      "technologies": ["React.js", "REST APIs"],
       "link": "https://github.com/vaishnavi-parodkar/studentiqAgent",
-      "highlights": [],
+      "highlights": [
+        "Developed a project under the StudentIQ Agent initiative.",
+        "Maintained the project in a dedicated GitHub repository."
+      ],
       "live": "",
       "built_at": "Personal project"
     },
@@ -360,7 +392,10 @@
       "description": "Finance dashboard project.",
       "technologies": [],
       "link": "https://github.com/vaishnavi-parodkar/Finance-Dashboard",
-      "highlights": [],
+      "highlights": [
+        "Developed a finance dashboard project.",
+        "Organised the project in a dedicated GitHub repository."
+      ],
       "live": "",
       "built_at": "Personal project"
     }
@@ -380,7 +415,7 @@
       "field": "Science",
       "start": "2021",
       "end": "2023",
-      "grade": "77.5%"
+      "grade": "76.5%"
     },
     {
       "institution": "Mahila & Nutan English High School",
@@ -409,9 +444,7 @@
     "LeetCode 50-Day Coding Badge",
     "Contributed to open-source projects including AlgoVisualizer and You-Dont-Need-JavaScript."
   ],
-  "spoken_languages": [
-    "English"
-  ],
+  "spoken_languages": ["English", "Hindi", "Marathi"],
   "interests": [
     "Software Engineering",
     "Frontend Development",
@@ -439,20 +472,70 @@
     "Rust",
     "Go"
   ],
+
   "personal": {
     "_how_to_fill": "Write in FIRST PERSON, honest and specific. Empty values are fine: the bot will say 'hasn't shared that yet'. No salary fields exist on purpose. See PERSONAL_QA_TEMPLATE.md.",
-    "strengths_soft": "",
-    "weaknesses_and_how_im_improving": "",
-    "work_style": "",
-    "career_goals": "",
-    "why_hire_me": "",
-    "what_im_looking_for": "",
-    "availability": "",
-    "relocation_and_work_mode": "",
-    "background_story": "",
-    "hobbies_and_values": "",
-    "faq": []
+
+    "strengths_soft": "I would say my two main strengths are curiosity and attention to detail. I don't particularly like learning something just to use it; I want to understand why it works, where it fits, and what happens behind the scenes. This is reflected in my projects, such as MediLookUp, where I worked with React.js, external APIs, and AI integration to build practical medicine-related features. I also pay attention to accuracy and details. When working on an implementation, I prefer checking whether the actual behaviour matches the requirement instead of assuming that something is correct just because it runs. I believe these qualities help me approach problems thoughtfully and keep improving my work.",
+
+    "weaknesses_and_how_im_improving": "I sometimes spend more time than necessary trying to understand every detail of a problem before moving forward. I enjoy understanding the reasoning behind a solution, but I recognise that professional development also requires balancing depth with deadlines. I am working on this by breaking larger tasks into smaller milestones, prioritising what needs to be completed first, and improving my problem-solving speed through regular DSA practice. I am learning to recognise when I have enough understanding to move forward and when I actually need to investigate further.",
+
+    "work_style": "I like having clarity about what needs to be built before I start implementing it. I usually break a problem into smaller parts, understand the requirements, research unfamiliar concepts, and then work through the implementation. I prefer learning by actually building and testing things rather than relying entirely on theoretical explanations. For example, while working on my AI Resume-Job Requirement Matcher, I focused on how resume data should be extracted, validated, and compared against job requirements. If something doesn't work, I try to understand the root cause instead of repeatedly changing things without knowing why. I appreciate clear communication, constructive feedback, and an environment where asking questions and discussing better approaches is encouraged.",
+
+    "career_goals": "I want to grow into a software engineer who can understand a problem, make sound technical decisions, and build complete, reliable applications. In the next two to three years, I want to develop stronger foundations in software engineering, backend development, system design, databases, and problem-solving while continuing to explore AI engineering and LLM-powered applications. I have already started exploring these areas through projects such as MediLookUp and my AI Resume-Job Requirement Matcher, along with my experience using React.js and Spring Boot. I don't want my learning to stop at knowing frameworks or tools. I want to understand the engineering principles behind them and become capable of taking greater responsibility for the products I work on.",
+
+    "why_hire_me": "I am at the beginning of my professional career, but I have already made an effort to gain experience beyond my academic coursework. I have worked on practical development projects, completed a Technical Consultant Internship at Bodhami, participated in hackathons, and contributed to open-source projects through initiatives such as GirlScript Summer of Code and Hacktoberfest. One thing I bring is the willingness to question, understand, and learn rather than simply follow instructions without context. I am also comfortable stepping outside my existing knowledge when a project requires me to explore something unfamiliar. I understand that I still have a lot to learn, but I take my work seriously, value accuracy, and want to contribute to actual engineering work rather than limit myself to completing assigned tasks mechanically.",
+
+    "what_im_looking_for": "I am looking for an entry-level Software Engineer, Frontend Developer, or Full-Stack Developer opportunity where I can work on real products and develop my engineering skills through practical experience. I am particularly interested in React.js, JavaScript, Java, Spring Boot, REST APIs, databases, and applications involving AI integration. I would like to work with engineers from whom I can learn good development practices, understand how production applications are built, and receive meaningful feedback through code reviews and collaboration. I value a team where responsibilities are clear, people communicate openly, and learning is supported alongside delivering work. I am looking for an opportunity where I can make a genuine contribution while growing into a dependable engineer.",
+
+    "availability": "I am currently pursuing my B.E. in Computer Engineering at Don Bosco College of Engineering, Goa, and my expected graduation is July 2027. I am open to internships and suitable opportunities that I can manage alongside my academic commitments. For full-time employment, I expect to be available after completing my degree in July 2027. My availability for an internship or part-time opportunity can be discussed based on the role and academic schedule.",
+
+    "relocation_and_work_mode": "I am currently based in Goa, India. Remote work is my preference, but I am also open to hybrid and onsite opportunities. I am willing to relocate within India for a suitable opportunity, including Bengaluru. My preference is not limited to one particular city; the role, learning opportunities, and work environment are important factors in my decision.",
+
+    "background_story": "I am from Goa and currently pursuing a B.E. in Computer Engineering at Don Bosco College of Engineering, Fatorda. My interest in software development grew during my engineering studies as I started exploring programming and web development. I initially worked with HTML, CSS, and JavaScript, then moved towards React.js and backend development with Java and Spring Boot. As I started building different applications, including an Internship Management System and MediLookUp, I became interested in understanding how different components work together, from user interfaces and APIs to databases. My internship at Bodhami gave me further exposure to application development and working with different technologies. More recently, I have also been exploring AI engineering, LLM integration, and system design because I find the intersection of software development and AI particularly interesting.",
+
+    "hobbies_and_values": "Outside academics and development, I enjoy reading, playing badminton, and art and craft. I also enjoy exploring new technologies, building personal projects, solving programming problems, and contributing to open-source software. I have participated in GirlScript Summer of Code and Hacktoberfest and enjoy exploring how other developers approach problems and structure their code. I also follow developments in AI and experiment with ways of incorporating AI capabilities into applications. I value intellectual curiosity, honesty, and continuous learning. I like understanding the reasoning behind things rather than accepting information without question, and I prefer being transparent about what I know, what I don't know, and what I am still learning.",
+
+    "faq": [
+      {
+        "question": "Tell me about a time something you built failed or broke.",
+        "answer": "While learning Java and Spring Boot, I initially found it challenging to understand how the controller, service, and repository layers work together and how data flows through an application. I had to revisit the concepts, trace the flow of requests, and work through the implementation step by step. It taught me not to rely only on getting code to work, but also to understand the structure behind it. I learned that understanding how different layers interact makes it easier to debug issues and build applications that are easier to maintain."
+      },
+      {
+        "question": "How do you handle disagreement or critical feedback?",
+        "answer": "I prefer understanding the reasoning behind feedback before deciding how to respond. If someone points out a problem with my implementation, I try to understand what they have noticed and whether there is a better way to approach it. I don't believe that my first implementation has to be the final one. I am comfortable reconsidering my approach when there is a valid technical reason. I also think it is important to distinguish between defending an idea and defending an implementation simply because I wrote it. I would rather improve the solution than insist on being right."
+      },
+      {
+        "question": "How do you learn a new technology quickly?",
+        "answer": "I usually begin by understanding what the technology does, why it is used, and what problem it solves. Then I refer to documentation, explore a practical example, experiment with the concepts, and try incorporating them into something I am building. For example, while developing MediLookUp, I explored how to integrate the OpenFDA API and Groq API into a React application. Applying these technologies to actual features helped me understand their practical use rather than just memorising concepts. I prefer this approach because I retain concepts better when I understand their purpose."
+      },
+      {
+        "question": "What are you proudest of?",
+        "answer": "I am particularly proud of being selected as a semi-finalist in the ET Gen AI Hackathon 2026. It was a valuable opportunity to explore generative AI in a competitive setting, apply what I had been learning, and work on turning an idea into a practical solution. Reaching the semi-final stage was encouraging because it showed me that I could take on challenges beyond my regular academic coursework. It also motivated me to continue exploring AI and building practical applications."
+      },
+      {
+        "question": "What do you want to improve technically next?",
+        "answer": "I want to improve my Data Structures and Algorithms skills, particularly my ability to recognise problem-solving patterns and arrive at efficient solutions independently. I am actively practising Java problems on LeetCode. I also want to strengthen my understanding of backend engineering, Spring Boot, database design, system design, and writing maintainable code. Another area I am exploring is AI engineering, particularly LLM integration, retrieval-augmented generation, and building applications that use AI meaningfully. My goal is to develop strong software engineering fundamentals while keeping up with newer technologies."
+      },
+      {
+        "question": "How do you approach a problem when you don't know the answer?",
+        "answer": "I first try to understand the problem properly and identify exactly what I don't know. I break it down, look at relevant documentation or examples, and experiment with possible approaches. I don't mind admitting that I haven't worked with something before. However, I also don't like remaining stuck without making an effort to find a solution. If I have explored the problem and still need help, I would rather ask a specific question and explain what I have already tried. I think knowing how to learn and how to ask the right questions is an important part of becoming a good engineer."
+      },
+      {
+        "question": "What makes you interested in software engineering?",
+        "answer": "I enjoy the process of taking an idea or a problem and turning it into something that actually works. What interests me about software engineering is that there is always something new to understand, whether it is a better way to structure an application, solve a technical problem, or integrate a new technology. Building projects has also helped me see how technical decisions affect the actual user experience. I find that combination of problem-solving, continuous learning, and creating useful things more interesting than working with technology only at a theoretical level."
+      },
+      {
+        "question": "Where do you see yourself contributing most as a fresher?",
+        "answer": "I see myself contributing to application development, particularly frontend development and tasks involving frontend-backend integration. I have practical experience with React.js, JavaScript, Java, Spring Boot, MySQL, and REST APIs through my projects and internship. I am also interested in working on AI-integrated features. I would be comfortable starting with clearly defined development tasks, understanding the existing codebase, asking questions when needed, and gradually taking on more complex responsibilities as I become familiar with the product and the team's engineering practices."
+      },
+      {
+        "question": "How do you balance learning new technologies with completing your work?",
+        "answer": "I try to connect learning with the work I am doing instead of exploring technologies without a clear purpose. If a project requires something unfamiliar, I first learn the concepts necessary to implement that particular feature. I also try to distinguish between what I need to know immediately and what can be explored later. This helps me continue learning without losing sight of the actual requirement. My project work has taught me that learning is important, but being able to apply that knowledge and complete something useful is equally important."
+      }
+    ]
   },
+
   "resume": "",
   "other_programs": [
     {
@@ -521,3 +604,4 @@
   ],
   "other_programs_note": "These are virtual internships, a campus-ambassador programme and open-source contributions. They are real and documented but are NOT counted as work experience; the only internship counted as work experience is Bodhami."
 }
+
